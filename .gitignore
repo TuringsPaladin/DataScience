@@ -221,3 +221,20 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Virtual environment
+.venv/
+
+# Python cache
+*.pyc
+
+# IntelliJ configuration
+.idea/
+*.iml
+
+# Jupyter cache
+.ipynb_checkpoints/
+
+# Local datasets and generated results
+data/
+outputs/
